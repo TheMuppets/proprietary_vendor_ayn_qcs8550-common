@@ -747,7 +747,6 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-kalama_3_4_0 \
     init.kernel.post_boot-kalama_default_3_4_1 \
     init.kernel.post_boot \
-    init.qcom.class_core \
     init.qcom.post_boot \
     init.qcom.sensors \
     init.qti.kernel \
