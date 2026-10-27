@@ -12187,14 +12187,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qti.kernel",
-    owner: "ayn",
-    src: "proprietary/vendor/bin/init.qti.kernel.sh",
-    filename: "init.qti.kernel.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qti.keymaster",
     owner: "ayn",
     src: "proprietary/vendor/bin/init.qti.keymaster.sh",

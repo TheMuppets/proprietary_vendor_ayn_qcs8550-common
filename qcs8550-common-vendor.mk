@@ -749,7 +749,6 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot \
     init.qcom.post_boot \
     init.qcom.sensors \
-    init.qti.kernel \
     init.qti.keymaster \
     init.qti.media \
     init.qti.qcv \
